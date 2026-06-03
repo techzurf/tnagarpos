@@ -1,0 +1,6 @@
+{
+  "name": "Nexus POS",
+  "description": "Premium modern ERP + POS management system UI for a multi-branch mobile retail business.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
